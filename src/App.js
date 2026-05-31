@@ -1,7 +1,6 @@
 // src/App.js
 import React, { useState, useEffect } from "react";
 import { questionData } from "./data/questionsData";
-import ProgressStats from "./components/ProgressStats";
 import PreviewMode from "./components/PreviewMode";
 
 // ----------------------------
@@ -206,10 +205,6 @@ const App = () => {
     return "bg-green-700/50";
   };
 
-  const masteredCount =
-    Object.values(mastery).filter(
-      (q) => q.correct >= 3
-    ).length;
 
   if (!currentQuestion) return null;
 
